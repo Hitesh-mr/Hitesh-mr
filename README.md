@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=260&section=header&text=Hitesh%20Prajapati&fontSize=46&fontColor=e9d5ff&animation=fadeIn&fontAlignY=36&desc=Frontend%20Developer%20%7C%20AI-Assisted%20Engineering&descAlignY=55&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=260&section=header&text=Hitesh%20Prajapati&fontSize=46&fontColor=e9d5ff&animation=fadeIn&fontAlignY=36&desc%20%7C%20AI-Assisted%20Engineering&descAlignY=55&descSize=18" width="100%"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Frontend+Developer+%40+EazyGrow+Ventures;Building+with+React.js+%2B+AI+Dev+Platforms;Vibe+Coding+%E2%80%94+Lovable+%C2%B7+Bolt.new+%C2%B7+Claude+Code;Shipping+production+products%2C+not+demos&font=Fira+Code&center=true&width=650&height=50&color=c4b5fd&vCenter=true&size=20&pause=1800&background=00000000" />
+  <img src="https://readme-typing-svg.demolab.com/?lines=Building+with+React.js+%2B+AI+Dev+Platforms;Vibe+Coding+%E2%80%94+Lovable+%C2%B7+Bolt.new+%C2%B7+Claude+Code;Shipping+production+products%2C+not+demos&font=Fira+Code&center=true&width=650&height=50&color=c4b5fd&vCenter=true&size=20&pause=1800&background=00000000" />
 </a>
 
 <br/>
@@ -28,8 +28,6 @@
 Frontend developer focused on **AI-assisted engineering** — building production websites, CRM tools, and landing pages by combining **React.js** with modern AI development platforms. I operate at the intersection of frontend engineering and applied AI: using tools like **Lovable, Bolt.new, Claude Code, and Google AI Studio** to ship real products faster than traditional workflows.
 
 **Four live client websites** delivered across startup consultancy, legal-compliance, and product-brand sectors. Working daily across **15+ AI platforms** spanning generative AI, content automation, workflow orchestration, and no-code prototyping.
-
-Currently working as a **Web Developer and AI Tool Expert** at **EazyGrow Ventures Pvt. Ltd.**
 
 <br/>
 
