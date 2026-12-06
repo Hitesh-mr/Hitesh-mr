@@ -12,8 +12,6 @@
 ![Role](https://img.shields.io/badge/💼-Web%20Developer%20%26%20AI%20Tool%20Expert-6d28d9?style=flat-square&labelColor=1e1b4b)
 ![Available](https://img.shields.io/badge/🟢-Open%20to%20Freelance-8b5cf6?style=flat-square&labelColor=1e1b4b)
 
-<a href="mailto:hp853202@gmail.com"><img src="https://img.shields.io/badge/Email-hp853202%40gmail.com-7c3aed?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1e1b4b"/></a>
-<a href="https://www.linkedin.com/in/hitesh-prajapati-5b9b2830b/"><img src="https://img.shields.io/badge/LinkedIn-Hitesh%20Prajapati-8b5cf6?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1e1b4b"/></a>
 <a href="https://github.com/Hitesh-mr"><img src="https://img.shields.io/badge/GitHub-Hitesh--mr-a78bfa?style=for-the-badge&logo=github&logoColor=white&labelColor=1e1b4b"/></a>
 <a href="https://github.com/Hitesh-mr/Portfolio"><img src="https://img.shields.io/badge/Portfolio-Source%20Code-9333ea?style=for-the-badge&logo=github&logoColor=white&labelColor=1e1b4b"/></a>
 
@@ -273,8 +271,6 @@ open_to:
 
 <div align="center">
 
-<a href="mailto:hp853202@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://www.linkedin.com/in/hitesh-prajapati-5b9b2830b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="https://github.com/Hitesh-mr"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 <a href="https://github.com/Hitesh-mr/Portfolio"><img src="https://img.shields.io/badge/Portfolio-9333ea?style=for-the-badge&logo=github&logoColor=white"/></a>
 
